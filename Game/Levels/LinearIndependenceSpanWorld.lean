@@ -1,3 +1,4 @@
+import Game.Levels.VectorSpaceWorld
 import Game.Levels.LinearIndependenceSpanWorld.Level01
 import Game.Levels.LinearIndependenceSpanWorld.Level02
 import Game.Levels.LinearIndependenceSpanWorld.Level03

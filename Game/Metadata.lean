@@ -1,2 +1,2 @@
-import GameServer.Commands
+import GameApi.Commands
 import Mathlib.Tactic

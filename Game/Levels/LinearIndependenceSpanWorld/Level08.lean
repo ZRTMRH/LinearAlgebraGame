@@ -1,5 +1,14 @@
 import Game.Levels.LinearIndependenceSpanWorld.Level07
 
+namespace Finset
+
+theorem sum_eq_sum_diff_singleton_add {α M : Type*} [DecidableEq α] [AddCommMonoid M]
+    {s : Finset α} {a : α} (ha : a ∈ s) (f : α → M) :
+    s.sum f = (s \ {a}).sum f + f a := by
+  simpa [Finset.sdiff_singleton_eq_erase, add_comm] using (Finset.add_sum_erase s f ha).symm
+
+end Finset
+
 namespace LinearAlgebraGame
 
 World "LinearIndependenceSpanWorld"
@@ -163,10 +172,10 @@ lemma zero_coeff_from_not_in_span (K V : Type) [Field K] [AddCommGroup V] [Vecto
       _ = inv_fv • (-(s \ {v}).sum (fun w => f w • w)) := by
         rw [g2]
       _ = inv_fv • ((-1 : K) • ((s \ {v}).sum (fun w => f w • w))) := by rw [neg_one_smul_v]
-      _ = inv_fv • ( ((s \ {v}).sum (fun w => (-1 : K) • (f w • w)))) := by rw [@smul_sum]
+      _ = inv_fv • ( ((s \ {v}).sum (fun w => (-1 : K) • (f w • w)))) := by rw [@Finset.smul_sum]
       _= inv_fv • ( ((s \ {v}).sum (fun w => ((-1 : K) * (f w)) • w))) := by
         simp [smul_smul]
-      _=(s \ {v}).sum (fun w => inv_fv • (((-1 : K) * (f w)) • w)) := by rw[@smul_sum]
+      _=(s \ {v}).sum (fun w => inv_fv • (((-1 : K) * (f w)) • w)) := by rw[@Finset.smul_sum]
       _= (s \ {v}).sum (fun w => (inv_fv * ((-1 : K) * (f w))) • w) := by
         simp [smul_smul]
   set g : V → K := fun w => inv_fv * ((-1 : K) * (f w))
@@ -204,7 +213,7 @@ Statement linear_independent_insert_of_not_in_span
     Hint "Now, we want to split {hf} into two, breaking off \{{v}} so we have a sum over a subset of S"
     Hint "We can rewrite the sum as: ∑(s \\ \{{v}}) + f(v)•v = 0. This separation is key to our proof."
     Hint (hidden := true) "Try `rw [sum_eq_sum_diff_singleton_add {hvIns}] at {hf}`"
-    rw [sum_eq_sum_diff_singleton_add hvIns] at hf
+    rw [Finset.sum_eq_sum_diff_singleton_add hvIns (fun w => f w • w)] at hf
 
     Hint "Now, that we have a sum over `(s \\ \{{v}})`, we want to show `↑(s \\ \{{v}}) ⊆ S`."
     Hint "**Mathematical Intuition**: Elements in s \\ \{{v}} must be in S since they can't equal v."

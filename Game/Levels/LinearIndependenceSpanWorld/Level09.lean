@@ -102,7 +102,7 @@ lemma fw_sum_equality (K V : Type) [Field K] [AddCommGroup V] [VectorSpace K V] 
   (hfw' : fw' = fun v => ite (v ∈ sw) (fx w * fw v) 0) :
   fx w • w = (sw ∪ (sx \ {w})).sum (fun v => fw' v • v) := by
   rw[hfw']; simp; simp only [mul_smul]
-  rw[(smul_sum (r := fx w) (s := sw) (f := fun v => fw v • v)).symm]
+  rw[(Finset.smul_sum (r := fx w) (s := sw) (f := fun v => fw v • v)).symm]
   rw[hfw]
 
 /--

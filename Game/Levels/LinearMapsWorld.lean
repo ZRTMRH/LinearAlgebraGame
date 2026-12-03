@@ -1,3 +1,4 @@
+import Game.Levels.LinearIndependenceSpanWorld
 import Game.Levels.LinearMapsWorld.Level01
 import Game.Levels.LinearMapsWorld.Level02
 import Game.Levels.LinearMapsWorld.Level03
