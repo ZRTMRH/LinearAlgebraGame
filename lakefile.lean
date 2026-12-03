@@ -5,11 +5,13 @@ package Game where
   moreLeanArgs := #[
     "-Dtactic.hygienic=false",
     "-Dlinter.unusedVariables.funArgs=false",
+    "-Dlinter.tacticAnalysis.introMerge=false",
     "-Dtrace.debug=false"
   ]
   moreServerOptions := #[
     ⟨`tactic.hygienic, false⟩,
     ⟨`linter.unusedVariables.funArgs, true⟩,
+    ⟨`linter.tacticAnalysis.introMerge, false⟩,
     ⟨`trace.debug, true⟩
   ]
 
