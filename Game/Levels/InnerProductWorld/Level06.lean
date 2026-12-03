@@ -70,7 +70,7 @@ Statement ortho_decom (u v : V) (h : v ≠ 0) : orthogonal (u - (⟪u,v⟫ / (�
   Hint (hidden := true) "Try `suffices h_nonzero : ⟪v, v⟫ ≠ 0`"
   suffices h_nonzero : ⟪v, v⟫ ≠ 0
   Hint (hidden := true) "Try `field_simp [h_nonzero]`"
-  · field_simp [h_nonzero]
+  · field_simp [h_nonzero] <;> ring
   Hint "Now prove that ⟪v,v⟫ ≠ 0 when v ≠ 0"
   Hint (hidden := true) "Try `intro contr`"
   intro contr

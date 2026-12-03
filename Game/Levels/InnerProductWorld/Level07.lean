@@ -122,8 +122,7 @@ lemma norm_sq_scaled_eq {V : Type} [AddCommGroup V] [VectorSpace ℂ V]  [InnerP
   rw [sca_mul c v]
   ring_nf
   simp [c_def]
-  field_simp [ne_of_gt v_pos]
-  ring
+  field_simp [ne_of_gt v_pos] <;> ring
 
 NewTheorem LinearAlgebraGame.norm_zero_v LinearAlgebraGame.pythagorean LinearAlgebraGame.inner_self_nonneg
   LinearAlgebraGame.inner_self_eq_zero LinearAlgebraGame.sca_mul LinearAlgebraGame.ortho_decom

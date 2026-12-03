@@ -219,7 +219,7 @@ theorem ortho_decom_parts (u v : V) (h : v ≠ 0) :
       intro contr
       apply h
       exact (inner_self_eq_zero v).1 contr
-    field_simp [h_nonzero]
+    field_simp [h_nonzero] <;> ring
 
 -- Lemma that the real part of a complex number is bounded by its norm
 theorem re_le_abs (z : ℂ) : z.re ≤ ‖z‖ := by
