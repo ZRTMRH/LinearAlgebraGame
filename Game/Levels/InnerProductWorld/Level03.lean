@@ -54,12 +54,6 @@ If you have hypotheses `h1 : 0 ≤ a`, `h2 : 0 ≤ b`, then `Left.mul_nonneg h1 
 TheoremDoc Left.mul_nonneg as "Left.mul_nonneg" in "ℂ"
 
 /--
-`sq_eq_sq` is a proof that if `a` and `b` are nonnegative, `a^2 = b^2` if and only if `a = b`. If you
-have hypotheses `h1 : 0 ≤ a`, `h2 : 0 ≤ b`, then `sq_eq_sq h1 h2` is a proof that `a ^ 2 = b ^ 2 ↔ a = b`.
--/
-TheoremDoc sq_eq_sq as "sq_eq_sq" in "ℝ"
-
-/--
 `mul_assoc` is a proof that multiplication is associative. That is, that if you have `a, b, c`, then
 `a * (b * c) = (a * b) * c`.
 -/
@@ -130,7 +124,13 @@ The square root of a positive real number is positive.
 -/
 TheoremDoc Real.sqrt_pos as "Real.sqrt_pos" in "ℝ"
 
-NewTheorem norm_nonneg Left.mul_nonneg sq_eq_sq sq_eq_sq₀ mul_assoc Complex.mul_conj Complex.normSq_eq_norm_sq Complex.re_ofReal_mul Complex.add_re Complex.conj_re add_nonneg le_trans mul_nonneg add_sq Real.sqrt_pos LinearAlgebraGame.norm_nonneg_v LinearAlgebraGame.norm_sq_eq
+/--
+`inner_smul_right_v a v w` is a proof that `⟪v, a • w⟫ = conj a * ⟪v, w⟫`.
+-/
+TheoremDoc LinearAlgebraGame.inner_smul_right_v as "inner_smul_right_v" in "Inner Product"
+
+NewTheorem norm_nonneg Left.mul_nonneg sq_eq_sq₀ mul_assoc Complex.mul_conj Complex.normSq_eq_norm_sq Complex.re_ofReal_mul Complex.add_re Complex.conj_re add_nonneg le_trans mul_nonneg add_sq Real.sqrt_pos LinearAlgebraGame.norm_nonneg_v LinearAlgebraGame.norm_sq_eq
+  LinearAlgebraGame.inner_smul_right_v
 
 DisabledTheorem LinearAlgebraGame.sca_mul sca_mul
 
@@ -144,15 +144,15 @@ Statement sca_mul (a : ℂ) (v: V) : ‖a • v‖= ‖a‖ * ‖v‖ := by
   have h1 := norm_nonneg a
   Hint (hidden := true) "Try `have h2 := norm_nonneg_v v`"
   have h2 := norm_nonneg_v v
-  
+
   Hint "Combine these to get non-negativity of the product."
   Hint (hidden := true) "Try `have g1 := Left.mul_nonneg h1 h2`"
   have g1 := Left.mul_nonneg h1 h2
-  
+
   Hint "Also get non-negativity of the left side."
   Hint (hidden := true) "Try `have g2 := norm_nonneg_v (a • v)`"
   have g2 := norm_nonneg_v (a • v)
-  
+
   Hint "Now apply the square equality theorem to reduce to proving the squared version."
   Hint (hidden := true) "Try `apply (sq_eq_sq₀ g2 g1).1`"
   apply (sq_eq_sq₀ g2 g1).1
