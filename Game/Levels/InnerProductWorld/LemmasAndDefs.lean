@@ -1,13 +1,13 @@
 import Game.Levels.LinearIndependenceSpanWorld
 import Game.Levels.VectorSpaceWorld
 
--- Minimal Mathlib imports for Lean 4.21.0 - avoiding conflicts with custom definitions
-import Mathlib.Data.Complex.Basic
-import Mathlib.Data.Real.Basic
+-- Minimal Mathlib imports - avoiding conflicts with custom definitions
+import Mathlib.Basic.Complex.Basic
+import Mathlib.Basic.Real.Basic
 import Mathlib.Analysis.Complex.AbsMax  -- For Complex absolute value
 import Mathlib.Analysis.Normed.Group.Basic
 import Mathlib.Analysis.Complex.Basic  -- For Complex.normSq_eq_norm_sq
-import Mathlib.Data.Real.Sqrt  -- For Real.sq_sqrt
+import Mathlib.Analysis.Real.Sqrt  -- For Real.sq_sqrt
 
 open Function Set VectorSpace
 
@@ -220,7 +220,7 @@ theorem ortho_decom_parts (u v : V) (h : v ≠ 0) :
       apply h
       exact (inner_self_eq_zero v).1 contr
     field_simp [h_nonzero]
-    grind -- TODO
+    ring
 
 -- Lemma that the real part of a complex number is bounded by its norm
 theorem re_le_abs (z : ℂ) : z.re ≤ ‖z‖ := by

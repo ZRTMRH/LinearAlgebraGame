@@ -45,9 +45,9 @@ Each world:
 
 ## Key Dependencies
 
-- **Lean 4.21.0** - The proof assistant (latest version)
-- **mathlib 4.21.0** - Comprehensive mathematics library
-- **lean4game 4.21.0** - Game framework (local or remote depending on `LEAN4GAME` env var)
+- **Lean 4.36.0** - The proof assistant (pinned in `lean-toolchain`)
+- **mathlib v4.36.0** - Comprehensive mathematics library
+- **GameServer v4.36.0** - Game framework from `hhu-adam/GameServer` (levels use `import GameApi`); the dependency tags follow the Lean version
 - **checkdecls** - Declaration checking tool for blueprint verification (working)
 
 ## Development Workflow
@@ -69,14 +69,14 @@ The game covers:
 ## Local Development
 
 For local development with the game framework:
-- Set `LEAN4GAME.local=true` in Lake configuration
-- Ensure the lean4game server is available at `../lean4game/server`
+- Clone the game server (`leangame`) next to this repository and start it with `npm start`; it finds games in sibling folders
+- To build against that local GameServer instead of the GitHub one, run `lake update -R -Kleangame.local --keep-toolchain`
 - Use `lake build` to compile the game
 - The game generates a web interface for interactive theorem proving
 
 ## Architecture Notes
 
-- **Game Framework Integration**: Uses lean4game's `GameServer.Commands` for web interface
+- **Game Framework Integration**: Uses the `GameApi` library from `hhu-adam/GameServer` for the web interface
 - **Tactic System**: Imports extensive mathlib tactics while filtering some for educational purposes
 - **World Organization**: Sequential progression with dependency management
 - **Educational Design**: Focuses on proof techniques rather than computation

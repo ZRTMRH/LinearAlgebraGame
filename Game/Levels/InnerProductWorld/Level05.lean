@@ -21,7 +21,13 @@ This is the Pythagorean Theorem. If you have vectors `u v`, and `h : orthogonal 
 -/
 TheoremDoc LinearAlgebraGame.pythagorean as "pythagorean" in "Inner Product"
 
+/--
+`inner_add_right_v u v w` is a proof that `⟪u, v + w⟫ = ⟪u, v⟫ + ⟪u, w⟫`.
+-/
+TheoremDoc LinearAlgebraGame.inner_add_right_v as "inner_add_right_v" in "Inner Product"
+
 NewTheorem LinearAlgebraGame.norm_sq_eq LinearAlgebraGame.inner_add_left LinearAlgebraGame.inner_conj_symm
+  LinearAlgebraGame.inner_add_right_v
 
 variable {V : Type} [AddCommGroup V] [VectorSpace ℂ V] [InnerProductSpace_v V]
 open Function Set VectorSpace Real InnerProductSpace_v Complex

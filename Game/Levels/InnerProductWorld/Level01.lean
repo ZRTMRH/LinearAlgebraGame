@@ -231,15 +231,56 @@ TheoremDoc mul_le_mul_of_nonneg_right as "mul_le_mul_of_nonneg_right" in "Inner 
 /-- `div_mul_cancel` shows that division followed by multiplication cancels. -/
 TheoremDoc div_mul_cancel as "div_mul_cancel" in "Inner Product"
 
-/-- `sq_eq_sq₀` relates squared values. -/
+/--
+`sq_eq_sq₀` is a proof that if `a` and `b` are nonnegative, `a^2 = b^2` if and only if `a = b`. If you
+have hypotheses `h1 : 0 ≤ a`, `h2 : 0 ≤ b`, then `sq_eq_sq₀ h1 h2` is a proof that `a ^ 2 = b ^ 2 ↔ a = b`.
+-/
 TheoremDoc sq_eq_sq₀ as "sq_eq_sq₀" in "Inner Product"
 
 /-- `sq_nonneg` shows that squares are nonnegative. -/
 TheoremDoc sq_nonneg as "sq_nonneg" in "Inner Product"
 
+/--
+`InnerProductSpace_v.inner_smul_left` is the inner product axiom `⟪a • v, w⟫ = a * ⟪v, w⟫`, written
+with its full name. It is the same statement as `inner_smul_left`.
+-/
+TheoremDoc LinearAlgebraGame.InnerProductSpace_v.inner_smul_left as "InnerProductSpace_v.inner_smul_left" in "Inner Product"
+
+/--
+`InnerProductSpace_v.inner_self_im_zero` is the inner product axiom `⟪v, v⟫.im = 0`, written
+with its full name. It is the same statement as `inner_self_im_zero`.
+-/
+TheoremDoc LinearAlgebraGame.InnerProductSpace_v.inner_self_im_zero as "InnerProductSpace_v.inner_self_im_zero" in "Inner Product"
+
+/--
+`InnerProductSpace_v.inner_self_nonneg` is the inner product axiom `0 ≤ ⟪v, v⟫.re`, written
+with its full name. It is the same statement as `inner_self_nonneg`.
+-/
+TheoremDoc LinearAlgebraGame.InnerProductSpace_v.inner_self_nonneg as "InnerProductSpace_v.inner_self_nonneg" in "Inner Product"
+
+/--
+`InnerProductSpace_v.inner_self_eq_zero` is the inner product axiom `⟪v, v⟫ = 0 ↔ v = 0`, written
+with its full name. It is the same statement as `inner_self_eq_zero`.
+-/
+TheoremDoc LinearAlgebraGame.InnerProductSpace_v.inner_self_eq_zero as "InnerProductSpace_v.inner_self_eq_zero" in "Inner Product"
+
+/--
+`InnerProductSpace_v.inner_add_left` is the inner product axiom `⟪u + v, w⟫ = ⟪u, w⟫ + ⟪v, w⟫`, written
+with its full name. It is the same statement as `inner_add_left`.
+-/
+TheoremDoc LinearAlgebraGame.InnerProductSpace_v.inner_add_left as "InnerProductSpace_v.inner_add_left" in "Inner Product"
+
+/--
+`InnerProductSpace_v.inner_conj_symm` is the inner product axiom `⟪v, w⟫ = conj ⟪w, v⟫`, written
+with its full name. It is the same statement as `inner_conj_symm`.
+-/
+TheoremDoc LinearAlgebraGame.InnerProductSpace_v.inner_conj_symm as "InnerProductSpace_v.inner_conj_symm" in "Inner Product"
+
 NewTactic «case» ring_nf field_simp norm_cast
 NewTheorem mul_le_mul_of_nonneg_right div_mul_cancel sq_eq_sq₀ sq_nonneg
   Real.sqrt_nonneg LinearAlgebraGame.inner_self_im_zero LinearAlgebraGame.inner_self_nonneg LinearAlgebraGame.inner_self_eq_zero LinearAlgebraGame.inner_add_left LinearAlgebraGame.inner_smul_left LinearAlgebraGame.inner_conj_symm
+  LinearAlgebraGame.InnerProductSpace_v.inner_smul_left
+  LinearAlgebraGame.InnerProductSpace_v.inner_self_im_zero LinearAlgebraGame.InnerProductSpace_v.inner_self_nonneg LinearAlgebraGame.InnerProductSpace_v.inner_self_eq_zero LinearAlgebraGame.InnerProductSpace_v.inner_add_left LinearAlgebraGame.InnerProductSpace_v.inner_conj_symm
 
 TheoremTab "Inner Product"
 TheoremTab "ℝ"

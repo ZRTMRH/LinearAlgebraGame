@@ -124,10 +124,23 @@ lemma norm_sq_scaled_eq {V : Type} [AddCommGroup V] [VectorSpace ℂ V]  [InnerP
   simp [c_def]
   field_simp [ne_of_gt v_pos]
 
+/--
+If `u` is orthogonal to `v`, then any scalar multiple of `u` is also orthogonal to `v`. The syntax is
+`left_smul_ortho u v c h`, where `h : orthogonal u v`.
+-/
+TheoremDoc LinearAlgebraGame.left_smul_ortho as "left_smul_ortho" in "Inner Product"
+
+/--
+If `u` is orthogonal to `v`, then `v` is orthogonal to `u`. The syntax is `ortho_swap u v h`, where
+`h : orthogonal u v`.
+-/
+TheoremDoc LinearAlgebraGame.ortho_swap as "ortho_swap" in "Inner Product"
+
 NewTheorem LinearAlgebraGame.norm_zero_v LinearAlgebraGame.pythagorean LinearAlgebraGame.inner_self_nonneg
   LinearAlgebraGame.inner_self_eq_zero LinearAlgebraGame.sca_mul LinearAlgebraGame.ortho_decom
   LinearAlgebraGame.norm_nonneg_v LinearAlgebraGame.inner_zero_right_v mul_le_mul_of_nonneg_right
   div_mul_cancel sq_nonneg LinearAlgebraGame.le_of_sq_le_sq
+  LinearAlgebraGame.left_smul_ortho LinearAlgebraGame.ortho_swap
   LinearAlgebraGame.norm_nonzero_of_nonzero LinearAlgebraGame.norm_sq_decomposition
   LinearAlgebraGame.scaled_norm_le_original LinearAlgebraGame.norm_pos_of_nonzero
   LinearAlgebraGame.norm_sq_scaled_eq
@@ -233,7 +246,6 @@ Statement Cauchy_Schwarz (u v : V) : ‖⟪u,v⟫‖ ≤ ‖u‖ * ‖v‖ := by
     Hint "Now we can take square roots of both sides to get the original inequality."
     Hint "Taking square roots preserves inequalities for non-negative numbers."
     Hint "The norm of the inner product is already what we need."
-    Hint (hidden := true) "Try `-- rw [norm_inner_eq_abs] -- No longer needed`"
     -- rw [norm_inner_eq_abs] -- No longer needed, ‖⟪u,v⟫‖ is already the norm
     -- Convert to the product squared
     Hint (hidden := true) "Try `have ts : ‖u‖^2 * ‖v‖^2 = (‖u‖ * ‖v‖)^2 := by (ring)`"

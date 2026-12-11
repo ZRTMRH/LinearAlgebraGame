@@ -1,3 +1,4 @@
+import Game.Levels.TutorialWorld
 import Game.Levels.VectorSpaceWorld.Level01
 import Game.Levels.VectorSpaceWorld.Level02
 import Game.Levels.VectorSpaceWorld.Level03
@@ -9,7 +10,7 @@ namespace LinearAlgebraGame
 World "VectorSpaceWorld"
 Title "Vector Space World"
 
--- Dependency TutorialWorld → VectorSpaceWorld -- TODO
+Dependency TutorialWorld → VectorSpaceWorld
 
 Introduction
 "

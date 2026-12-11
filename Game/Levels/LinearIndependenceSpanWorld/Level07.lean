@@ -174,8 +174,15 @@ must be equal. In this case, this proves that functions will be equal.
 -/
 TheoremDoc LinearAlgebraGame.linear_combination_unique as "linear_combination_unique" in "Vector Spaces"
 
+/--
+`Finset.union_subset` is the version of `union_subset` for finite sets: if `s ⊆ u` and `t ⊆ u`, then
+`s ∪ t ⊆ u`.
+-/
+TheoremDoc Finset.union_subset as "Finset.union_subset" in "Sets"
+
 NewTheorem Finset.coe_union Finset.sum_add_distrib Finset.sum_sub_distrib Finset.sum_subset
 sub_smul sub_eq_zero Finset.notMem_union LinearAlgebraGame.sum_diff_eq_zero_of_equal_combinations
+Finset.union_subset
 
 NewTactic by_cases funext specialize
 
@@ -194,8 +201,8 @@ f = g := by
   Hint (hidden := true) "Try `funext x`"
   funext x
 
-  Hint "Now, we can split into cases where either x ∈ (s ∪ t) or not."
-  Hint "This case split is crucial: if x is in the union, we'll use linear independence; if not, both functions are zero."
+  Hint (strict := true) "Now, we can split into cases where either x ∈ (s ∪ t) or not."
+  Hint (strict := true) "This case split is crucial: if x is in the union, we'll use linear independence; if not, both functions are zero."
   Hint (hidden := true) (strict:=true) "Try `by_cases h : x ∈ (s ∪ t)`"
   by_cases h : x ∈ (s ∪ t)
   Hint "Case 1: x ∈ (s ∪ t). Let's unfold the definition of linear independence."
@@ -243,13 +250,12 @@ f = g := by
   Hint "Case 2: x ∉ (s ∪ t). This means x is neither in s nor in t."
   Hint "In this case, both f(x) and g(x) are zero by our hypotheses hf0 and hg0."
   Hint (hidden := true) "Try `rw[Finset.notMem_union] at h`"
+  rw[Finset.notMem_union] at h
   Hint "Split the negation of the union into two parts."
   Hint (hidden := true) "Try `cases' h with hxs hxt`"
-  Hint "Note: The game may appear to stall after the next step. If it does, you can proceed to the next level - the proof is complete."
+  cases' h with hxs hxt
   Hint "Both functions are zero outside their domains, so f(x) = 0 = g(x)."
   Hint (hidden := true) "Try `rw[hf0 x hxs, hg0 x hxt]`"
-  rw[Finset.notMem_union] at h
-  cases' h with hxs hxt
   rw[hf0 x hxs, hg0 x hxt]
 
 Conclusion "Congratulations! The next two levels are optional challenges, and although they are

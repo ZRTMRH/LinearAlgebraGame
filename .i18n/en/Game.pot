@@ -1,7 +1,7 @@
 msgid ""
 msgstr "Project-Id-Version: Game v4.36.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-21\n"
+"POT-Creation-Date: 2026-12-11\n"
 "Last-Translator: \n"
 "Language-Team: none\n"
 "Language: en\n"
@@ -1470,7 +1470,7 @@ msgstr ""
 #. §7: `Module K V`
 #. §8: `•`
 #. §9: `\\smul`
-#: Game/Levels/VectorSpaceWorld.lean:14
+#: Game/Levels/VectorSpaceWorld.lean:15
 msgid "## Welcome to Vector Space World!\n"
 "\n"
 "In this world, you'll build up the basic theory of vector spaces through formal proofs in Lean.\n"
@@ -1685,7 +1685,7 @@ msgid "Again, try the §0 tactic to change the goal. You can also solve the leve
 "§1 statement if you combine your hypotheses."
 msgstr ""
 
-#: Game/Levels/InnerProductWorld/Level03.lean:153
+#: Game/Levels/InnerProductWorld/Level03.lean:152
 msgid "Also get non-negativity of the left side."
 msgstr ""
 
@@ -1697,11 +1697,11 @@ msgstr ""
 msgid "Apply linear independence to finish the proof."
 msgstr ""
 
-#: Game/Levels/InnerProductWorld/Level07.lean:188
+#: Game/Levels/InnerProductWorld/Level07.lean:201
 msgid "Apply the Pythagorean theorem using orthogonality."
 msgstr ""
 
-#: Game/Levels/LinearIndependenceSpanWorld/Level07.lean:232
+#: Game/Levels/LinearIndependenceSpanWorld/Level07.lean:239
 msgid "Apply the linear independence conclusion to our specific vector x."
 msgstr ""
 
@@ -1713,7 +1713,7 @@ msgstr ""
 msgid "Base case: prove 0 + 0 = 0."
 msgstr ""
 
-#: Game/Levels/LinearIndependenceSpanWorld/Level07.lean:249
+#: Game/Levels/LinearIndependenceSpanWorld/Level07.lean:257
 msgid "Both functions are zero outside their domains, so f(x) = 0 = g(x)."
 msgstr ""
 
@@ -1725,15 +1725,15 @@ msgstr ""
 msgid "But this contradicts our assumption that v ∉ span(S)! Therefore f(v) must be 0."
 msgstr ""
 
-#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:261
+#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:267
 msgid "Case 1: When w ∈ sx, we need to carefully construct our linear combination."
 msgstr ""
 
-#: Game/Levels/LinearIndependenceSpanWorld/Level07.lean:201
+#: Game/Levels/LinearIndependenceSpanWorld/Level07.lean:208
 msgid "Case 1: x ∈ (s ∪ t). Let's unfold the definition of linear independence."
 msgstr ""
 
-#: Game/Levels/LinearIndependenceSpanWorld/Level07.lean:243
+#: Game/Levels/LinearIndependenceSpanWorld/Level07.lean:250
 msgid "Case 2: x ∉ (s ∪ t). This means x is neither in s nor in t."
 msgstr ""
 
@@ -1749,11 +1749,11 @@ msgstr ""
 msgid "Challenge Level - Span After Removing Elements"
 msgstr ""
 
-#: Game/Levels/InnerProductWorld/Level03.lean:149
+#: Game/Levels/InnerProductWorld/Level03.lean:148
 msgid "Combine these to get non-negativity of the product."
 msgstr ""
 
-#: Game/Levels/LinearIndependenceSpanWorld/Level07.lean:255
+#: Game/Levels/LinearIndependenceSpanWorld/Level07.lean:261
 msgid "Congratulations! The next two levels are optional challenges, and although they are\n"
 "difficult, if you were able to complete this level, you should be able to complete the next two."
 msgstr ""
@@ -1766,7 +1766,7 @@ msgstr ""
 msgid "Expand the inner product using linearity properties."
 msgstr ""
 
-#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:248
+#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:254
 msgid "Extract the finite set sw and function fw that represent w as a linear combination of S \\\\ {«{w}»}."
 msgstr ""
 
@@ -1826,21 +1826,21 @@ msgstr ""
 msgid "First, break down the subspace definition to access the closure properties."
 msgstr ""
 
-#: Game/Levels/InnerProductWorld/Level03.lean:143
+#: Game/Levels/InnerProductWorld/Level03.lean:142
 msgid "First, establish non-negativity of the norms to use the square equality theorem."
 msgstr ""
 
-#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:236
+#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:242
 msgid "First, introduce an arbitrary element, unfold definitions and simp"
 msgstr ""
 
 #. §0: `v = 0`
 #. §1: `v = 0`
-#: Game/Levels/InnerProductWorld/Level07.lean:142
+#: Game/Levels/InnerProductWorld/Level07.lean:155
 msgid "First, let's handle the case when §0. When §1, both sides become 0."
 msgstr ""
 
-#: Game/Levels/LinearIndependenceSpanWorld/Level07.lean:191
+#: Game/Levels/LinearIndependenceSpanWorld/Level07.lean:198
 msgid "First, note that you have a goal of proving two functions equal. Try to instead prove it for\n"
 "an arbitrary value."
 msgstr ""
@@ -1858,7 +1858,7 @@ msgstr ""
 msgid "First, show the range is non-empty by proving 0 is in it."
 msgstr ""
 
-#: Game/Levels/InnerProductWorld/Level05.lean:30
+#: Game/Levels/InnerProductWorld/Level05.lean:36
 msgid "First, try to remove the squares."
 msgstr ""
 
@@ -1961,7 +1961,7 @@ msgid "Goal §0 unfolds to §1."
 msgstr ""
 
 #. §0: `w ∈ sx`
-#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:254
+#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:260
 msgid "Here, we can split into two cases: whether or not §0"
 msgstr ""
 
@@ -2040,6 +2040,28 @@ msgstr ""
 msgid "If §0 is a linearly independent set, and we have §1, then §2 is also linearly independent."
 msgstr ""
 
+#. §0: `u`
+#. §1: `v`
+#. §2: `u`
+#. §3: `v`
+#. §4: `left_smul_ortho u v c h`
+#. §5: `h : orthogonal u v`
+#: Game/Levels/InnerProductWorld/Level07.lean:127
+msgid "If §0 is orthogonal to §1, then any scalar multiple of §2 is also orthogonal to §3. The syntax is\n"
+"§4, where §5."
+msgstr ""
+
+#. §0: `u`
+#. §1: `v`
+#. §2: `v`
+#. §3: `u`
+#. §4: `ortho_swap u v h`
+#. §5: `h : orthogonal u v`
+#: Game/Levels/InnerProductWorld/Level07.lean:133
+msgid "If §0 is orthogonal to §1, then §2 is orthogonal to §3. The syntax is §4, where\n"
+"§5."
+msgstr ""
+
 #. §0: `v ∈ S`
 #. §1: `v ∈ span K V S`
 #: Game/Levels/LinearIndependenceSpanWorld/Level02.lean:47
@@ -2109,7 +2131,7 @@ msgstr ""
 msgid "In any vector space V over K, the scalar 0 multiplied by any vector gives the zero vector."
 msgstr ""
 
-#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:278
+#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:284
 msgid "In order to manipulate the sum better, it would be nice to rewrite the set you are summing over."
 msgstr ""
 
@@ -2144,7 +2166,7 @@ msgid "In our final level, we'll introduce the concept of **isomorphisms** - the
 "**Note:** If you see hints appearing multiple times, this is a known issue with the game framework. Simply continue with your proof - the level will work correctly despite any duplicate hints."
 msgstr ""
 
-#: Game/Levels/LinearIndependenceSpanWorld/Level07.lean:244
+#: Game/Levels/LinearIndependenceSpanWorld/Level07.lean:251
 msgid "In this case, both f(x) and g(x) are zero by our hypotheses hf0 and hg0."
 msgstr ""
 
@@ -2468,16 +2490,16 @@ msgstr ""
 msgid "Just typing §0 will solve the goal."
 msgstr ""
 
-#: Game/Levels/InnerProductWorld/Level05.lean:42
+#: Game/Levels/InnerProductWorld/Level05.lean:48
 msgid "Keep simplifying!"
 msgstr ""
 
-#: Game/Levels/LinearIndependenceSpanWorld/Level07.lean:206
+#: Game/Levels/LinearIndependenceSpanWorld/Level07.lean:213
 msgid "Key insight: We'll apply linear independence to the difference function (f - g) over the union s ∪ t."
 msgstr ""
 
 #. §0: `span K V (S \\ {«{w}»}) ⊆ span K V S`
-#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:336
+#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:342
 msgid "Lastly, we must prove that §0. This is simple with span_mono"
 msgstr ""
 
@@ -2551,7 +2573,7 @@ msgid "Look at hA. When all the assumptions are met, we get §0, which is our go
 "However, we still don't have a hypothesis that §1."
 msgstr ""
 
-#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:290
+#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:296
 msgid "Mathematical insight: We're decomposing x = Σ(fx v • v) into two parts: contributions from S\\\\{«{w}»} and from w itself."
 msgstr ""
 
@@ -2588,7 +2610,7 @@ msgid "Most levels in this game will require you to prove a mathematical theorem
 "goals when the left side of an equation is the same as the right side, at least up to definitions."
 msgstr ""
 
-#: Game/Levels/InnerProductWorld/Level07.lean:220
+#: Game/Levels/InnerProductWorld/Level07.lean:233
 msgid "Multiplying both sides by ‖v‖² gives ‖⟪u,v⟫‖² ≤ ‖u‖² * ‖v‖²."
 msgstr ""
 
@@ -2608,10 +2630,6 @@ msgstr ""
 msgid "Norm of a Scaled Vector"
 msgstr ""
 
-#: Game/Levels/LinearIndependenceSpanWorld/Level07.lean:248
-msgid "Note: The game may appear to stall after the next step. If it does, you can proceed to the next level - the proof is complete."
-msgstr ""
-
 #: Game/Levels/LinearMapsWorld/Level08.lean:85
 msgid "Now apply injectivity to get v = 0."
 msgstr ""
@@ -2620,7 +2638,7 @@ msgstr ""
 msgid "Now apply the scalar multiplication closure property h3. Since w ∈ W and subspaces are closed under scalar multiplication, 0 • w ∈ W."
 msgstr ""
 
-#: Game/Levels/InnerProductWorld/Level03.lean:157
+#: Game/Levels/InnerProductWorld/Level03.lean:156
 msgid "Now apply the square equality theorem to reduce to proving the squared version."
 msgstr ""
 
@@ -2629,7 +2647,7 @@ msgid "Now factor out the v using add_smul in reverse: (-1) • v + (1) • v = 
 msgstr ""
 
 #. §0: `v ≠ 0`
-#: Game/Levels/InnerProductWorld/Level07.lean:157
+#: Game/Levels/InnerProductWorld/Level07.lean:170
 msgid "Now for the main case where §0. We'll use orthogonal decomposition."
 msgstr ""
 
@@ -2666,7 +2684,7 @@ msgstr ""
 msgid "Now on to the last level in the tutorial world!"
 msgstr ""
 
-#: Game/Levels/InnerProductWorld/Level06.lean:75
+#: Game/Levels/InnerProductWorld/Level06.lean:76
 msgid "Now prove that ⟪v,v⟫ ≠ 0 when v ≠ 0"
 msgstr ""
 
@@ -2818,15 +2836,15 @@ msgstr ""
 msgid "Now we bound the cross term 2*⟪u,v⟫.re using Cauchy-Schwarz."
 msgstr ""
 
-#: Game/Levels/InnerProductWorld/Level07.lean:233
+#: Game/Levels/InnerProductWorld/Level07.lean:246
 msgid "Now we can take square roots of both sides to get the original inequality."
 msgstr ""
 
-#: Game/Levels/LinearIndependenceSpanWorld/Level07.lean:217
+#: Game/Levels/LinearIndependenceSpanWorld/Level07.lean:224
 msgid "Now we can use the fact that both s and t are subsets of S to show their union is too."
 msgstr ""
 
-#: Game/Levels/InnerProductWorld/Level07.lean:169
+#: Game/Levels/InnerProductWorld/Level07.lean:182
 msgid "Now we establish the key properties of our decomposition."
 msgstr ""
 
@@ -2958,7 +2976,7 @@ msgstr ""
 #. §8: `0`
 #. §9: `sx`
 #. §10: `let`
-#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:285
+#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:291
 msgid "Now, let's consider the function we will be summing. To get a sum of §0, we need two parts:\n"
 "the sum over §1 getting §2, and the sum over §3 to get §4. This can be thought of as\n"
 "two separate functions. The first function will be similar to §5, but since we do not know what\n"
@@ -3002,7 +3020,7 @@ msgid "Now, try the §0 tactic. Remember that if your goal is §1, you can use �
 msgstr ""
 
 #. §0: `⟪u + v, u + v⟫`
-#: Game/Levels/InnerProductWorld/Level05.lean:34
+#: Game/Levels/InnerProductWorld/Level05.lean:40
 msgid "Now, try to expand §0 with our additivity properties."
 msgstr ""
 
@@ -3014,7 +3032,7 @@ msgstr ""
 msgid "Now, try to use some of the theorems we know"
 msgstr ""
 
-#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:316
+#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:322
 msgid "Now, use the functions we have defined"
 msgstr ""
 
@@ -3024,7 +3042,7 @@ msgid "Now, use the §0 tactic to split up your and statement hypothesis."
 msgstr ""
 
 #. §0: `w ∉ sx`
-#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:325
+#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:331
 msgid "Now, we are on the second case, when §0."
 msgstr ""
 
@@ -3033,7 +3051,7 @@ msgid "Now, we can apply all of our hypotheses to close the goal"
 msgstr ""
 
 #. §0: `fx w • w`
-#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:303
+#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:309
 msgid "Now, we can create the second function, which will be added to get the missing §0"
 msgstr ""
 
@@ -3046,16 +3064,16 @@ msgstr ""
 msgid "Now, we can rearrange our equation hf to isolate v."
 msgstr ""
 
-#: Game/Levels/LinearIndependenceSpanWorld/Level07.lean:197
+#: Game/Levels/LinearIndependenceSpanWorld/Level07.lean:204
 msgid "Now, we can split into cases where either x ∈ (s ∪ t) or not."
 msgstr ""
 
 #. §0: `obtain`
-#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:247
+#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:253
 msgid "Now, we have two helpful statements. We can use §0 to get sets and functions from them"
 msgstr ""
 
-#: Game/Levels/LinearIndependenceSpanWorld/Level07.lean:227
+#: Game/Levels/LinearIndependenceSpanWorld/Level07.lean:234
 msgid "Now, we simply have to prove the requirements of hS"
 msgstr ""
 
@@ -3068,7 +3086,7 @@ msgid "Now, what information can we get out of «{hxA}»?"
 msgstr ""
 
 #. §0: `fx'`
-#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:296
+#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:302
 msgid "Now, you can prove that summing §0 over our set gives the correct value."
 msgstr ""
 
@@ -3125,7 +3143,7 @@ msgstr ""
 msgid "Prove set equality by showing both inclusions: null space ⊆ singleton set containing 0 and singleton set containing 0 ⊆ null space."
 msgstr ""
 
-#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:310
+#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:316
 msgid "Prove the sum equality by expanding definitions."
 msgstr ""
 
@@ -3145,7 +3163,7 @@ msgstr ""
 msgid "Rewrite -x as (-1) • x using our theorem from Level 3. This connects negation to scalar multiplication."
 msgstr ""
 
-#: Game/Levels/InnerProductWorld/Level07.lean:191
+#: Game/Levels/InnerProductWorld/Level07.lean:204
 msgid "Rewrite u using our decomposition u = c • v + w."
 msgstr ""
 
@@ -3221,11 +3239,11 @@ msgstr ""
 msgid "Since T is surjective, by definition there exists v such that T v = w. Use the surjectivity hypothesis directly."
 msgstr ""
 
-#: Game/Levels/InnerProductWorld/Level07.lean:201
+#: Game/Levels/InnerProductWorld/Level07.lean:214
 msgid "Since c = ⟪u,v⟫/‖v‖², we get ‖c • v‖² = ‖⟪u,v⟫‖²/‖v‖²."
 msgstr ""
 
-#: Game/Levels/InnerProductWorld/Level07.lean:190
+#: Game/Levels/InnerProductWorld/Level07.lean:203
 msgid "Since c•v and w are orthogonal, the Pythagorean theorem tells us their norms add in quadrature."
 msgstr ""
 
@@ -3233,7 +3251,7 @@ msgstr ""
 msgid "Since f(v) = 0, the equation becomes: ∑(s \\\\ {«{v}»}) f(w)•w = 0, which involves only vectors from S."
 msgstr ""
 
-#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:337
+#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:343
 msgid "Since removing an element makes a smaller set, its span is also smaller."
 msgstr ""
 
@@ -3259,11 +3277,11 @@ msgstr ""
 msgid "Since v = 0, we need to show T v = 0."
 msgstr ""
 
-#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:304
+#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:310
 msgid "Since w = Σ(fw v • v) over sw, we have fx(w) • w = fx(w) • Σ(fw v • v) = Σ(fx(w) • fw(v) • v)."
 msgstr ""
 
-#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:281
+#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:287
 msgid "Since w ∈ span(S \\\\ {«{w}»}), we know w ∉ sw (the set representing w can't contain w itself!)."
 msgstr ""
 
@@ -3271,11 +3289,11 @@ msgstr ""
 msgid "Since x is a linear combination of vectors from A, there must exist a finite set s ⊆ A and a function f such that x equals the sum."
 msgstr ""
 
-#: Game/Levels/InnerProductWorld/Level07.lean:209
+#: Game/Levels/InnerProductWorld/Level07.lean:222
 msgid "Since ‖u‖² = ‖c • v‖² + ‖w‖² and ‖w‖² ≥ 0, we have ‖c • v‖² ≤ ‖u‖²."
 msgstr ""
 
-#: Game/Levels/LinearIndependenceSpanWorld/Level07.lean:246
+#: Game/Levels/LinearIndependenceSpanWorld/Level07.lean:254
 msgid "Split the negation of the union into two parts."
 msgstr ""
 
@@ -3307,7 +3325,7 @@ msgstr ""
 msgid "Substituting f(v) = 0 simplifies our equation to a sum over S only."
 msgstr ""
 
-#: Game/Levels/InnerProductWorld/Level07.lean:215
+#: Game/Levels/InnerProductWorld/Level07.lean:228
 msgid "Substituting our expression for ‖c • v‖², we get ‖⟪u,v⟫‖²/‖v‖² ≤ ‖u‖²."
 msgstr ""
 
@@ -3323,7 +3341,7 @@ msgstr ""
 msgid "Surjectivity means range equals codomain."
 msgstr ""
 
-#: Game/Levels/InnerProductWorld/Level07.lean:234
+#: Game/Levels/InnerProductWorld/Level07.lean:247
 msgid "Taking square roots preserves inequalities for non-negative numbers."
 msgstr ""
 
@@ -3394,7 +3412,7 @@ msgid "The cross term bound: §0.\n"
 "which follows from the Cauchy–Schwarz inequality."
 msgstr ""
 
-#: Game/Levels/InnerProductWorld/Level07.lean:200
+#: Game/Levels/InnerProductWorld/Level07.lean:213
 msgid "The crucial step: express ‖c • v‖² in terms of the inner product."
 msgstr ""
 
@@ -3552,15 +3570,15 @@ msgid "The inner product expansion: §0.\n"
 "This expands the squared norm of a sum using the inner product."
 msgstr ""
 
-#: Game/Levels/LinearIndependenceSpanWorld/Level07.lean:223
+#: Game/Levels/LinearIndependenceSpanWorld/Level07.lean:230
 msgid "The key idea: if Σf = Σg, then Σ(f-g) = 0."
 msgstr ""
 
-#: Game/Levels/InnerProductWorld/Level07.lean:161
+#: Game/Levels/InnerProductWorld/Level07.lean:174
 msgid "The key insight: choose c = ⟪u,v⟫ / ‖v‖² to make w orthogonal to v."
 msgstr ""
 
-#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:255
+#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:261
 msgid "The key insight: if w appears in the representation of x, we'll replace it using its representation from S \\\\ {«{w}»}."
 msgstr ""
 
@@ -3604,16 +3622,16 @@ msgid "The nonempty property «{h1}» means there exists some element in W. Use 
 msgstr ""
 
 #. §0: `‖a • v‖= ‖a‖ * ‖v‖`
-#: Game/Levels/InnerProductWorld/Level03.lean:84
+#: Game/Levels/InnerProductWorld/Level03.lean:78
 msgid "The norm of a scalar multiple: §0.\n"
 "This fundamental property shows how norms interact with scalar multiplication."
 msgstr ""
 
-#: Game/Levels/InnerProductWorld/Level01.lean:247
+#: Game/Levels/InnerProductWorld/Level01.lean:288
 msgid "The norm of any vector is non-negative."
 msgstr ""
 
-#: Game/Levels/InnerProductWorld/Level07.lean:235
+#: Game/Levels/InnerProductWorld/Level07.lean:248
 msgid "The norm of the inner product is already what we need."
 msgstr ""
 
@@ -3625,11 +3643,11 @@ msgstr ""
 msgid "The null space of any linear map is a subspace of the domain."
 msgstr ""
 
-#: Game/Levels/InnerProductWorld/Level07.lean:174
+#: Game/Levels/InnerProductWorld/Level07.lean:187
 msgid "The orthogonality follows from our choice of c."
 msgstr ""
 
-#: Game/Levels/InnerProductWorld/Level03.lean:118
+#: Game/Levels/InnerProductWorld/Level03.lean:112
 msgid "The product of two non-negative real numbers is non-negative."
 msgstr ""
 
@@ -3645,11 +3663,11 @@ msgstr ""
 msgid "The range of any linear map is a subspace of the codomain."
 msgstr ""
 
-#: Game/Levels/InnerProductWorld/Level03.lean:103
+#: Game/Levels/InnerProductWorld/Level03.lean:97
 msgid "The real part of a complex conjugate equals the real part of the original number."
 msgstr ""
 
-#: Game/Levels/InnerProductWorld/Level03.lean:98
+#: Game/Levels/InnerProductWorld/Level03.lean:92
 msgid "The real part of a sum of complex numbers equals the sum of their real parts."
 msgstr ""
 
@@ -3712,17 +3730,17 @@ msgid "The span of sets is monotonic. Simply, this means that if you have §0,\n
 "then §1 is a proof that §2."
 msgstr ""
 
-#: Game/Levels/InnerProductWorld/Level03.lean:123
+#: Game/Levels/InnerProductWorld/Level03.lean:117
 msgid "The square of a sum: (a + b)² = a² + 2ab + b²."
 msgstr ""
 
 #. §0: `‖v‖ ^ 2 = ⟪v, v⟫.re`
-#: Game/Levels/InnerProductWorld/Level03.lean:90
+#: Game/Levels/InnerProductWorld/Level03.lean:84
 msgid "The square of the norm equals the real part of the inner product with itself:\n"
 "§0. This connects the geometric notion of length with the algebraic inner product."
 msgstr ""
 
-#: Game/Levels/InnerProductWorld/Level03.lean:128
+#: Game/Levels/InnerProductWorld/Level03.lean:122
 msgid "The square root of a positive real number is positive."
 msgstr ""
 
@@ -3730,7 +3748,7 @@ msgstr ""
 msgid "The square root of any real number is nonnegative"
 msgstr ""
 
-#: Game/Levels/InnerProductWorld/Level03.lean:108
+#: Game/Levels/InnerProductWorld/Level03.lean:102
 msgid "The sum of two non-negative real numbers is non-negative."
 msgstr ""
 
@@ -3831,7 +3849,7 @@ msgid "The §0 tactic is a powerful tool to help you to prove statements involvi
 msgstr ""
 
 #. §0: `funext`
-#: Game/Levels/LinearIndependenceSpanWorld/Level07.lean:193
+#: Game/Levels/LinearIndependenceSpanWorld/Level07.lean:200
 msgid "The §0 tactic is powerful for proving function equality - it says f = g if f(x) = g(x) for all x."
 msgstr ""
 
@@ -3851,36 +3869,36 @@ msgid "The §0 tactic uses a set of rewriting rules to simplify the goal or hypo
 msgstr ""
 
 #. §0: `sub_eq_zero`
-#: Game/Levels/LinearIndependenceSpanWorld/Level07.lean:239
+#: Game/Levels/LinearIndependenceSpanWorld/Level07.lean:246
 msgid "The §0 theorem says a - b = 0 ↔ a = b. We want the forward direction."
 msgstr ""
 
 #. §0: `coe_union`
-#: Game/Levels/LinearIndependenceSpanWorld/Level07.lean:213
+#: Game/Levels/LinearIndependenceSpanWorld/Level07.lean:220
 msgid "The §0 theorem tells us that ↑(s ∪ t) = ↑s ∪ ↑t, which is what we need."
 msgstr ""
 
-#: Game/Levels/LinearIndependenceSpanWorld/Level07.lean:205
+#: Game/Levels/LinearIndependenceSpanWorld/Level07.lean:212
 msgid "Think about the forwards proof. What set and function are we summing over when applying the linear independence of S?"
 msgstr ""
 
-#: Game/Levels/InnerProductWorld/Level07.lean:171
+#: Game/Levels/InnerProductWorld/Level07.lean:184
 msgid "Think of this geometrically: u is split into a part parallel to v (c•v) and a part perpendicular to v (w)."
 msgstr ""
 
-#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:326
+#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:332
 msgid "This case is simpler: if w doesn't appear in the representation of x, then x is already in span(S \\\\ {«{w}»})."
 msgstr ""
 
-#: Game/Levels/LinearIndependenceSpanWorld/Level07.lean:198
+#: Game/Levels/LinearIndependenceSpanWorld/Level07.lean:205
 msgid "This case split is crucial: if x is in the union, we'll use linear independence; if not, both functions are zero."
 msgstr ""
 
-#: Game/Levels/InnerProductWorld/Level07.lean:162
+#: Game/Levels/InnerProductWorld/Level07.lean:175
 msgid "This choice ensures ⟪w, v⟫ = ⟪u - c•v, v⟫ = ⟪u,v⟫ - c•‖v‖² = 0."
 msgstr ""
 
-#: Game/Levels/LinearIndependenceSpanWorld/Level07.lean:222
+#: Game/Levels/LinearIndependenceSpanWorld/Level07.lean:229
 msgid "This follows from our helper lemma about equal linear combinations."
 msgstr ""
 
@@ -3931,7 +3949,7 @@ msgstr ""
 msgid "This is an and statement, so you could use the §0 tactic and work from there. Instead, try §1 and see what happens."
 msgstr ""
 
-#: Game/Levels/LinearIndependenceSpanWorld/Level07.lean:207
+#: Game/Levels/LinearIndependenceSpanWorld/Level07.lean:214
 msgid "This is because if two linear combinations are equal, their difference equals zero!"
 msgstr ""
 
@@ -4089,11 +4107,11 @@ msgid "This is the Pythagorean Theorem. If you have vectors §0, and §1, then\n
 "§2 is a proof that §3."
 msgstr ""
 
-#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:338
+#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:344
 msgid "This is the easy direction: every linear combination of S \\\\ {«{w}»} is automatically a linear combination of S."
 msgstr ""
 
-#: Game/Levels/InnerProductWorld/Level07.lean:210
+#: Game/Levels/InnerProductWorld/Level07.lean:223
 msgid "This is the key inequality: the projection of u onto v has norm at most ‖u‖."
 msgstr ""
 
@@ -4184,11 +4202,11 @@ msgid "This is your first challenge level! It is meant to be an optional challen
 "Also, something that may be useful is the §17 function. §18 is the multiplicative inverse of §19."
 msgstr ""
 
-#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:311
+#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:317
 msgid "This lemma shows that fw' reconstructs exactly the fx w • w term we need."
 msgstr ""
 
-#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:298
+#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:304
 msgid "This lemma shows that fx' gives us x minus the contribution from w."
 msgstr ""
 
@@ -4267,7 +4285,7 @@ msgstr ""
 msgid "This seems familiar."
 msgstr ""
 
-#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:280
+#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:286
 msgid "This set equality is crucial for manipulating our sums correctly."
 msgstr ""
 
@@ -4288,11 +4306,11 @@ msgstr ""
 msgid "To prove a subset relation, we need to show that any element of the left set is also in the right set."
 msgstr ""
 
-#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:232
+#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:238
 msgid "To prove equality of spans, we'll show mutual inclusion: span S ⊆ span (S \\\\ {«{w}»}) and vice versa."
 msgstr ""
 
-#: Game/Levels/InnerProductWorld/Level03.lean:113
+#: Game/Levels/InnerProductWorld/Level03.lean:107
 msgid "Transitivity of the less-than-or-equal relation."
 msgstr ""
 
@@ -4321,7 +4339,7 @@ msgstr ""
 msgid "Try unfolding orthogonal"
 msgstr ""
 
-#: Game/Levels/InnerProductWorld/Level01.lean:251
+#: Game/Levels/InnerProductWorld/Level01.lean:292
 msgid "Try unfolding the new definition."
 msgstr ""
 
@@ -4428,19 +4446,19 @@ msgstr ""
 #: Game/Levels/LinearIndependenceSpanWorld/Level06.lean:58
 #: Game/Levels/LinearIndependenceSpanWorld/Level06.lean:60
 #: Game/Levels/LinearIndependenceSpanWorld/Level06.lean:62
-#: Game/Levels/LinearIndependenceSpanWorld/Level07.lean:194
-#: Game/Levels/LinearIndependenceSpanWorld/Level07.lean:199
-#: Game/Levels/LinearIndependenceSpanWorld/Level07.lean:202
-#: Game/Levels/LinearIndependenceSpanWorld/Level07.lean:208
-#: Game/Levels/LinearIndependenceSpanWorld/Level07.lean:214
-#: Game/Levels/LinearIndependenceSpanWorld/Level07.lean:218
-#: Game/Levels/LinearIndependenceSpanWorld/Level07.lean:224
-#: Game/Levels/LinearIndependenceSpanWorld/Level07.lean:229
-#: Game/Levels/LinearIndependenceSpanWorld/Level07.lean:233
+#: Game/Levels/LinearIndependenceSpanWorld/Level07.lean:201
+#: Game/Levels/LinearIndependenceSpanWorld/Level07.lean:206
+#: Game/Levels/LinearIndependenceSpanWorld/Level07.lean:209
+#: Game/Levels/LinearIndependenceSpanWorld/Level07.lean:215
+#: Game/Levels/LinearIndependenceSpanWorld/Level07.lean:221
+#: Game/Levels/LinearIndependenceSpanWorld/Level07.lean:225
+#: Game/Levels/LinearIndependenceSpanWorld/Level07.lean:231
+#: Game/Levels/LinearIndependenceSpanWorld/Level07.lean:236
 #: Game/Levels/LinearIndependenceSpanWorld/Level07.lean:240
-#: Game/Levels/LinearIndependenceSpanWorld/Level07.lean:245
 #: Game/Levels/LinearIndependenceSpanWorld/Level07.lean:247
-#: Game/Levels/LinearIndependenceSpanWorld/Level07.lean:250
+#: Game/Levels/LinearIndependenceSpanWorld/Level07.lean:252
+#: Game/Levels/LinearIndependenceSpanWorld/Level07.lean:255
+#: Game/Levels/LinearIndependenceSpanWorld/Level07.lean:258
 #: Game/Levels/LinearIndependenceSpanWorld/Level08.lean:188
 #: Game/Levels/LinearIndependenceSpanWorld/Level08.lean:190
 #: Game/Levels/LinearIndependenceSpanWorld/Level08.lean:192
@@ -4464,35 +4482,35 @@ msgstr ""
 #: Game/Levels/LinearIndependenceSpanWorld/Level08.lean:269
 #: Game/Levels/LinearIndependenceSpanWorld/Level08.lean:271
 #: Game/Levels/LinearIndependenceSpanWorld/Level08.lean:273
-#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:233
-#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:238
-#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:240
-#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:242
+#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:239
 #: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:244
-#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:249
-#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:251
-#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:256
-#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:263
-#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:266
+#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:246
+#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:248
+#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:250
+#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:255
+#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:257
+#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:262
 #: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:269
-#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:271
-#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:273
+#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:272
 #: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:275
-#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:282
-#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:291
-#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:293
+#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:277
+#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:279
+#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:281
+#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:288
+#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:297
 #: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:299
 #: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:305
-#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:307
-#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:312
-#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:320
-#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:322
-#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:327
-#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:329
-#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:331
+#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:311
+#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:313
+#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:318
+#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:326
+#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:328
 #: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:333
+#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:335
+#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:337
 #: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:339
-#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:341
+#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:345
+#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:347
 #: Game/Levels/LinearMapsWorld/Level01.lean:127
 #: Game/Levels/LinearMapsWorld/Level01.lean:129
 #: Game/Levels/LinearMapsWorld/Level02.lean:61
@@ -4583,8 +4601,8 @@ msgstr ""
 #: Game/Levels/LinearMapsWorld/Level11.lean:74
 #: Game/Levels/LinearMapsWorld/Level11.lean:76
 #: Game/Levels/LinearMapsWorld/Level11.lean:78
-#: Game/Levels/InnerProductWorld/Level01.lean:252
-#: Game/Levels/InnerProductWorld/Level01.lean:254
+#: Game/Levels/InnerProductWorld/Level01.lean:293
+#: Game/Levels/InnerProductWorld/Level01.lean:295
 #: Game/Levels/InnerProductWorld/Level02.lean:72
 #: Game/Levels/InnerProductWorld/Level02.lean:74
 #: Game/Levels/InnerProductWorld/Level02.lean:76
@@ -4600,29 +4618,29 @@ msgstr ""
 #: Game/Levels/InnerProductWorld/Level02.lean:101
 #: Game/Levels/InnerProductWorld/Level02.lean:103
 #: Game/Levels/InnerProductWorld/Level02.lean:105
-#: Game/Levels/InnerProductWorld/Level03.lean:144
-#: Game/Levels/InnerProductWorld/Level03.lean:146
-#: Game/Levels/InnerProductWorld/Level03.lean:150
-#: Game/Levels/InnerProductWorld/Level03.lean:154
-#: Game/Levels/InnerProductWorld/Level03.lean:158
-#: Game/Levels/InnerProductWorld/Level03.lean:162
-#: Game/Levels/InnerProductWorld/Level03.lean:167
-#: Game/Levels/InnerProductWorld/Level03.lean:169
-#: Game/Levels/InnerProductWorld/Level03.lean:171
-#: Game/Levels/InnerProductWorld/Level03.lean:173
-#: Game/Levels/InnerProductWorld/Level03.lean:175
-#: Game/Levels/InnerProductWorld/Level03.lean:177
-#: Game/Levels/InnerProductWorld/Level03.lean:179
+#: Game/Levels/InnerProductWorld/Level03.lean:143
+#: Game/Levels/InnerProductWorld/Level03.lean:145
+#: Game/Levels/InnerProductWorld/Level03.lean:149
+#: Game/Levels/InnerProductWorld/Level03.lean:153
+#: Game/Levels/InnerProductWorld/Level03.lean:157
+#: Game/Levels/InnerProductWorld/Level03.lean:161
+#: Game/Levels/InnerProductWorld/Level03.lean:166
+#: Game/Levels/InnerProductWorld/Level03.lean:168
+#: Game/Levels/InnerProductWorld/Level03.lean:170
+#: Game/Levels/InnerProductWorld/Level03.lean:172
+#: Game/Levels/InnerProductWorld/Level03.lean:174
+#: Game/Levels/InnerProductWorld/Level03.lean:176
+#: Game/Levels/InnerProductWorld/Level03.lean:178
 #: Game/Levels/InnerProductWorld/Level04.lean:51
 #: Game/Levels/InnerProductWorld/Level04.lean:53
-#: Game/Levels/InnerProductWorld/Level05.lean:31
-#: Game/Levels/InnerProductWorld/Level05.lean:35
 #: Game/Levels/InnerProductWorld/Level05.lean:37
-#: Game/Levels/InnerProductWorld/Level05.lean:39
+#: Game/Levels/InnerProductWorld/Level05.lean:41
 #: Game/Levels/InnerProductWorld/Level05.lean:43
 #: Game/Levels/InnerProductWorld/Level05.lean:45
-#: Game/Levels/InnerProductWorld/Level05.lean:47
 #: Game/Levels/InnerProductWorld/Level05.lean:49
+#: Game/Levels/InnerProductWorld/Level05.lean:51
+#: Game/Levels/InnerProductWorld/Level05.lean:53
+#: Game/Levels/InnerProductWorld/Level05.lean:55
 #: Game/Levels/InnerProductWorld/Level06.lean:51
 #: Game/Levels/InnerProductWorld/Level06.lean:54
 #: Game/Levels/InnerProductWorld/Level06.lean:57
@@ -4631,35 +4649,35 @@ msgstr ""
 #: Game/Levels/InnerProductWorld/Level06.lean:64
 #: Game/Levels/InnerProductWorld/Level06.lean:70
 #: Game/Levels/InnerProductWorld/Level06.lean:72
-#: Game/Levels/InnerProductWorld/Level06.lean:76
-#: Game/Levels/InnerProductWorld/Level06.lean:78
-#: Game/Levels/InnerProductWorld/Level06.lean:80
-#: Game/Levels/InnerProductWorld/Level07.lean:138
-#: Game/Levels/InnerProductWorld/Level07.lean:143
-#: Game/Levels/InnerProductWorld/Level07.lean:145
-#: Game/Levels/InnerProductWorld/Level07.lean:147
-#: Game/Levels/InnerProductWorld/Level07.lean:149
+#: Game/Levels/InnerProductWorld/Level06.lean:74
+#: Game/Levels/InnerProductWorld/Level06.lean:77
+#: Game/Levels/InnerProductWorld/Level06.lean:79
+#: Game/Levels/InnerProductWorld/Level06.lean:81
 #: Game/Levels/InnerProductWorld/Level07.lean:151
-#: Game/Levels/InnerProductWorld/Level07.lean:153
-#: Game/Levels/InnerProductWorld/Level07.lean:163
-#: Game/Levels/InnerProductWorld/Level07.lean:165
-#: Game/Levels/InnerProductWorld/Level07.lean:172
-#: Game/Levels/InnerProductWorld/Level07.lean:175
-#: Game/Levels/InnerProductWorld/Level07.lean:177
-#: Game/Levels/InnerProductWorld/Level07.lean:181
-#: Game/Levels/InnerProductWorld/Level07.lean:192
-#: Game/Levels/InnerProductWorld/Level07.lean:196
-#: Game/Levels/InnerProductWorld/Level07.lean:203
+#: Game/Levels/InnerProductWorld/Level07.lean:156
+#: Game/Levels/InnerProductWorld/Level07.lean:158
+#: Game/Levels/InnerProductWorld/Level07.lean:160
+#: Game/Levels/InnerProductWorld/Level07.lean:162
+#: Game/Levels/InnerProductWorld/Level07.lean:164
+#: Game/Levels/InnerProductWorld/Level07.lean:166
+#: Game/Levels/InnerProductWorld/Level07.lean:176
+#: Game/Levels/InnerProductWorld/Level07.lean:178
+#: Game/Levels/InnerProductWorld/Level07.lean:185
+#: Game/Levels/InnerProductWorld/Level07.lean:188
+#: Game/Levels/InnerProductWorld/Level07.lean:190
+#: Game/Levels/InnerProductWorld/Level07.lean:194
 #: Game/Levels/InnerProductWorld/Level07.lean:205
-#: Game/Levels/InnerProductWorld/Level07.lean:211
+#: Game/Levels/InnerProductWorld/Level07.lean:209
 #: Game/Levels/InnerProductWorld/Level07.lean:216
-#: Game/Levels/InnerProductWorld/Level07.lean:225
-#: Game/Levels/InnerProductWorld/Level07.lean:227
+#: Game/Levels/InnerProductWorld/Level07.lean:218
+#: Game/Levels/InnerProductWorld/Level07.lean:224
 #: Game/Levels/InnerProductWorld/Level07.lean:229
-#: Game/Levels/InnerProductWorld/Level07.lean:236
-#: Game/Levels/InnerProductWorld/Level07.lean:239
-#: Game/Levels/InnerProductWorld/Level07.lean:241
-#: Game/Levels/InnerProductWorld/Level07.lean:243
+#: Game/Levels/InnerProductWorld/Level07.lean:238
+#: Game/Levels/InnerProductWorld/Level07.lean:240
+#: Game/Levels/InnerProductWorld/Level07.lean:242
+#: Game/Levels/InnerProductWorld/Level07.lean:251
+#: Game/Levels/InnerProductWorld/Level07.lean:253
+#: Game/Levels/InnerProductWorld/Level07.lean:255
 #: Game/Levels/InnerProductWorld/Level08.lean:75
 #: Game/Levels/InnerProductWorld/Level08.lean:82
 #: Game/Levels/InnerProductWorld/Level08.lean:90
@@ -4681,7 +4699,7 @@ msgstr ""
 
 #. §0: `use fun v => fx' v + fw' v`
 #. §1: `simp only [add_smul]`
-#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:317
+#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:323
 msgid "Try §0, then Try §1"
 msgstr ""
 
@@ -4746,7 +4764,7 @@ msgstr ""
 
 #. §0: `exact?`
 #. §1: `exact`
-#: Game/Levels/InnerProductWorld/Level03.lean:165
+#: Game/Levels/InnerProductWorld/Level03.lean:164
 msgid "Use our theorems to simplify the goal. Also, remember the §0\n"
 "tactic can help you find when to use §1."
 msgstr ""
@@ -4772,11 +4790,11 @@ msgid "Use v as the witness and apply hypothesis h."
 msgstr ""
 
 #. §0: `ring_nf`
-#: Game/Levels/InnerProductWorld/Level03.lean:161
+#: Game/Levels/InnerProductWorld/Level03.lean:160
 msgid "Use §0 to simplify the goal"
 msgstr ""
 
-#: Game/Levels/VectorSpaceWorld.lean:10
+#: Game/Levels/VectorSpaceWorld.lean:11
 msgid "Vector Space World"
 msgstr ""
 
@@ -4802,7 +4820,7 @@ msgstr ""
 msgid "We can use the same set s for our linear combination in span B - we just need to show s ⊆ B."
 msgstr ""
 
-#: Game/Levels/InnerProductWorld/Level07.lean:170
+#: Game/Levels/InnerProductWorld/Level07.lean:183
 msgid "We have u = c • v + w by definition of w."
 msgstr ""
 
@@ -4826,7 +4844,7 @@ msgstr ""
 #. §0: `↔`
 #. §1: `.1`
 #. §2: `.2`
-#: Game/Levels/LinearIndependenceSpanWorld/Level07.lean:236
+#: Game/Levels/LinearIndependenceSpanWorld/Level07.lean:243
 msgid "We know now from hS that f x - g x = 0, and one of the new theorems lets us finish the proof.\n"
 "Remember that if you have a proof of §0, §1 will be a proof of the forwards direction and §2 the\n"
 "backwards."
@@ -4850,7 +4868,7 @@ msgstr ""
 
 #. §0: `v = 0`
 #. §1: `v ≠ 0`
-#: Game/Levels/InnerProductWorld/Level07.lean:137
+#: Game/Levels/InnerProductWorld/Level07.lean:150
 msgid "We need to consider two cases: when §0 and when §1."
 msgstr ""
 
@@ -4864,17 +4882,17 @@ msgid "We need to rewrite the second v as 1 • v. Use nth_rw to target only the
 "v (the one being added, not the one being scaled). This would be §0"
 msgstr ""
 
-#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:237
+#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:243
 msgid "We need to show any x ∈ span S is also in span (S \\\\ {«{w}»}). This is the harder direction."
 msgstr ""
 
-#: Game/Levels/LinearIndependenceSpanWorld/Level07.lean:221
+#: Game/Levels/LinearIndependenceSpanWorld/Level07.lean:228
 msgid "We need to show that the sum of the difference function equals zero."
 msgstr ""
 
 #. §0: `sw ∪ (sx \\ {«{w}»}) = (sw ∪ sx) \\ {«{w}»}`
 #. §1: `w ∉ sw`
-#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:279
+#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:285
 msgid "We need to show that §0 when §1."
 msgstr ""
 
@@ -4961,7 +4979,7 @@ msgid "We now understand scaling by §0 very well. We also have an axiom that sc
 msgstr ""
 
 #. §0: `↑(s ∪ t) ⊆ S`
-#: Game/Levels/LinearIndependenceSpanWorld/Level07.lean:211
+#: Game/Levels/LinearIndependenceSpanWorld/Level07.lean:218
 msgid "We now want to show §0. This is a type casted union. Instead, we want a union of\n"
 "type casts, so that we can use theorems having to do with unions. One of the theorems should help with this"
 msgstr ""
@@ -4970,7 +4988,7 @@ msgstr ""
 msgid "We use a helper lemma that proves: if s ⊆ S ∪ {«{v}»}, then s \\\\ {«{v}»} ⊆ S."
 msgstr ""
 
-#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:297
+#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:303
 msgid "We use a helper lemma that shows the sum equality."
 msgstr ""
 
@@ -4979,7 +4997,7 @@ msgid "We want to prove two separate cases: v ∈ s and v ∉ s. If v ∉ s, the
 "is linearly independent, so is s. If v ∈ s, then we have more work to do. "
 msgstr ""
 
-#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:231
+#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:237
 msgid "We want to prove two sets are equal. What theorem can help us with this?"
 msgstr ""
 
@@ -4987,7 +5005,7 @@ msgstr ""
 msgid "We want to show 0 ∈ W, but we know that 0 = 0 • w (from Level 1). Rewrite the goal using this fact."
 msgstr ""
 
-#: Game/Levels/InnerProductWorld/Level07.lean:189
+#: Game/Levels/InnerProductWorld/Level07.lean:202
 msgid "We want to show ‖u‖² = ‖c • v‖² + ‖w‖²"
 msgstr ""
 
@@ -5000,11 +5018,11 @@ msgid "We won't prove it in this game (although it isn't too difficult), but any
 "a single vector is also linearly independent."
 msgstr ""
 
-#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:262
+#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:268
 msgid "We'll combine elements from both sw and sx, but exclude w from sx to avoid duplication."
 msgstr ""
 
-#: Game/Levels/InnerProductWorld/Level07.lean:160
+#: Game/Levels/InnerProductWorld/Level07.lean:173
 msgid "We'll decompose u as c•v + w where w is orthogonal to v."
 msgstr ""
 
@@ -5012,7 +5030,7 @@ msgstr ""
 msgid "We'll prove the squared version first, then take square roots."
 msgstr ""
 
-#: Game/Levels/InnerProductWorld/Level07.lean:185
+#: Game/Levels/InnerProductWorld/Level07.lean:198
 msgid "We'll prove the squared version ‖⟪u,v⟫‖² ≤ ‖u‖² * ‖v‖² and then take square roots."
 msgstr ""
 
@@ -5032,11 +5050,11 @@ msgstr ""
 msgid "We'll work with the squared versions of both sides."
 msgstr ""
 
-#: Game/Levels/InnerProductWorld/Level07.lean:221
+#: Game/Levels/InnerProductWorld/Level07.lean:234
 msgid "We're almost there! This is the squared version of Cauchy-Schwarz."
 msgstr ""
 
-#: Game/Levels/LinearIndependenceSpanWorld/Level07.lean:228
+#: Game/Levels/LinearIndependenceSpanWorld/Level07.lean:235
 msgid "We're applying the linear independence property with our zero sum."
 msgstr ""
 
@@ -5111,7 +5129,7 @@ msgstr ""
 msgid "What set should we be summing over?"
 msgstr ""
 
-#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:259
+#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:265
 msgid "What set should we be summing over? Note that you have two different sets where functions are\n"
 "defined, sw and sx"
 msgstr ""
@@ -5152,7 +5170,7 @@ msgid "You have now completed Vector Space World! The theorems proven here will 
 "in future worlds. You can now move on to World 2: Linear Independence and Span World!"
 msgstr ""
 
-#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:344
+#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:350
 msgid "You have now finished the Linear Independence and Span World!"
 msgstr ""
 
@@ -5518,22 +5536,23 @@ msgstr ""
 #. §0: `sum_eq_sum_sdiff_singleton_add`
 #. §1: `s`
 #. §2: `h : i ∈ s`
-#. §3: `Finset.sum s (fun x => f x) = Finset.sum (s / {i}) (fun x => f x) + f i. The syntax is `
+#. §3: `Finset.sum s (fun x => f x) = Finset.sum (s \\ {i}) (fun x => f x) + f i`
+#. §4: `sum_eq_sum_sdiff_singleton_add h f`
 #: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:119
 msgid "§0 is a proof that if you have some set §1, with §2, then\n"
-"§3sum_eq_sum_sdiff_singleton_add h f`."
+"§3. The syntax is §4."
 msgstr ""
 
-#. §0: `sq_eq_sq`
+#. §0: `sq_eq_sq₀`
 #. §1: `a`
 #. §2: `b`
 #. §3: `a^2 = b^2`
 #. §4: `a = b`
 #. §5: `h1 : 0 ≤ a`
 #. §6: `h2 : 0 ≤ b`
-#. §7: `sq_eq_sq h1 h2`
+#. §7: `sq_eq_sq₀ h1 h2`
 #. §8: `a ^ 2 = b ^ 2 ↔ a = b`
-#: Game/Levels/InnerProductWorld/Level03.lean:56
+#: Game/Levels/InnerProductWorld/Level01.lean:234
 msgid "§0 is a proof that if §1 and §2 are nonnegative, §3 if and only if §4. If you\n"
 "have hypotheses §5, §6, then §7 is a proof that §8."
 msgstr ""
@@ -5604,7 +5623,7 @@ msgstr ""
 #. §0: `mul_assoc`
 #. §1: `a, b, c`
 #. §2: `a * (b * c) = (a * b) * c`
-#: Game/Levels/InnerProductWorld/Level03.lean:62
+#: Game/Levels/InnerProductWorld/Level03.lean:56
 msgid "§0 is a proof that multiplication is associative. That is, that if you have §1, then\n"
 "§2."
 msgstr ""
@@ -5705,7 +5724,7 @@ msgstr ""
 
 #. §0: `mul_conj`
 #. §1: `z * conj z = ↑(normSq z)`
-#: Game/Levels/InnerProductWorld/Level03.lean:68
+#: Game/Levels/InnerProductWorld/Level03.lean:62
 msgid "§0 is a proof that §1"
 msgstr ""
 
@@ -5743,16 +5762,23 @@ msgstr ""
 msgid "§0 is a proof that §1, or that the only vector with norm zero is the zero vector."
 msgstr ""
 
+#. §0: `inner_smul_right_v a v w`
+#. §1: `⟪v, a • w⟫ = conj a * ⟪v, w⟫`
+#: Game/Levels/InnerProductWorld/Level03.lean:127
+#: Game/Levels/InnerProductWorld/Level05.lean:24
+msgid "§0 is a proof that §1."
+msgstr ""
+
 #. §0: `normSq_eq_norm_sq`
 #. §1: `normSq z = ‖z‖ ^ 2`
 #. §2: `normSq`
-#: Game/Levels/InnerProductWorld/Level03.lean:73
+#: Game/Levels/InnerProductWorld/Level03.lean:67
 msgid "§0 is a proof that §1. It essentially unfolds the §2 definition."
 msgstr ""
 
 #. §0: `re_ofReal_mul`
 #. §1: `(↑r * z).re = r * z.re`
-#: Game/Levels/InnerProductWorld/Level03.lean:78
+#: Game/Levels/InnerProductWorld/Level03.lean:72
 msgid "§0 is a proof that §1. It is helpful when working with both real and\n"
 "complex numbers at the same time."
 msgstr ""
@@ -5935,6 +5961,19 @@ msgid "§0 is the contrapositive of the definition of a union of sets. It states
 "§1, then §2"
 msgstr ""
 
+#. §0: `InnerProductSpace_v.inner_smul_left`
+#. §1: `⟪a • v, w⟫ = a * ⟪v, w⟫`
+#. §2: `inner_smul_left`
+#: Game/Levels/InnerProductWorld/Level01.lean:243
+#: Game/Levels/InnerProductWorld/Level01.lean:249
+#: Game/Levels/InnerProductWorld/Level01.lean:255
+#: Game/Levels/InnerProductWorld/Level01.lean:261
+#: Game/Levels/InnerProductWorld/Level01.lean:267
+#: Game/Levels/InnerProductWorld/Level01.lean:273
+msgid "§0 is the inner product axiom §1, written\n"
+"with its full name. It is the same statement as §2."
+msgstr ""
+
 #. §0: `range_v K V W T`
 #: Game/Levels/LinearMapsWorld/Level03.lean:48
 msgid "§0 is the set of all possible outputs of T."
@@ -5943,6 +5982,23 @@ msgstr ""
 #. §0: `null_space_v T`
 #: Game/Levels/LinearMapsWorld/Level02.lean:43
 msgid "§0 is the set of vectors that T maps to zero."
+msgstr ""
+
+#. §0: `Finset.union_subset`
+#. §1: `union_subset`
+#. §2: `s ⊆ u`
+#. §3: `t ⊆ u`
+#. §4: `s ∪ t ⊆ u`
+#: Game/Levels/LinearIndependenceSpanWorld/Level07.lean:177
+msgid "§0 is the version of §1 for finite sets: if §2 and §3, then\n"
+"§4."
+msgstr ""
+
+#. §0: `Finset.subset_insert`
+#. §1: `subset_insert`
+#. §2: `s ⊆ insert a s`
+#: Game/Levels/LinearIndependenceSpanWorld/Level09.lean:222
+msgid "§0 is the version of §1 for finite sets: §2."
 msgstr ""
 
 #. §0: `norm_nonneg`
@@ -5996,11 +6052,6 @@ msgid "§0 means that a set of vectors is linearly independent. To say a set §1
 "Note that we use §7 here, which means that even though §8 can be infinite, §9 must be finite."
 msgstr ""
 
-#. §0: `sq_eq_sq₀`
-#: Game/Levels/InnerProductWorld/Level01.lean:234
-msgid "§0 relates squared values."
-msgstr ""
-
 #. §0: `smul_zero`
 #. §1: `a • 0 = 0`
 #: Game/Levels/LinearMapsWorld/Level01.lean:104
@@ -6019,7 +6070,7 @@ msgid "§0 shows that division followed by multiplication cancels."
 msgstr ""
 
 #. §0: `sq_nonneg`
-#: Game/Levels/InnerProductWorld/Level01.lean:237
+#: Game/Levels/InnerProductWorld/Level01.lean:240
 msgid "§0 shows that squares are nonnegative."
 msgstr ""
 
